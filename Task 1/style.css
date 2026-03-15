@@ -1,0 +1,81 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+}
+
+/* Header */
+
+header{
+    background:#222;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+/* Hero Section */
+
+.hero{
+    background:#007BFF;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero button{
+    padding:10px 20px;
+    margin-top:10px;
+    border:none;
+    background:white;
+    color:#007BFF;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* Services */
+
+.services{
+    display:flex;
+    justify-content:center;
+    padding:40px;
+    gap:20px;
+}
+
+.box{
+    background:#f4f4f4;
+    padding:20px;
+    width:250px;
+    text-align:center;
+    border-radius:8px;
+}
+
+/* About */
+
+.about{
+    text-align:center;
+    padding:40px;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+    padding:40px;
+    background:#f4f4f4;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
